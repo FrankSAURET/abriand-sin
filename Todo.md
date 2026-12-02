@@ -7,6 +7,15 @@
 1. ⏳ Capture réseau réelle (Fiddler/Wireshark) pour confirmer l'audit de télémétrie
 1. ⏳ Remplacer Live Preview (télémétrie Microsoft à clé fixe) par une alternative sans collecte
 
+# 2026.10.1.6
+1. ✅ Publication par Trusted Publishing (OIDC), plus aucun PAT : flux `.github/workflows/publier.yml` (étiquette `v<version>`, environnement `marketplace`, Marketplace seulement).
+1. ✅ `scripts/publier.mjs` + script npm `publier` : vérifie, pose et envoie l'étiquette ; `--dry-run` construit le `.vsix`. Garde-fou CHANGELOG adapté au format `##### [version]`.
+1. ✅ `@vscode/vsce` 4.1.1 exacte en devDependency (OIDC avec `api-version=7.2-preview.1`).
+1. ✅ `.vscodeignore` : `.github/`, `scripts/`, `CLAUDE.md`, `Todo.md` exclus du paquet.
+1. ✅ `CLAUDE.md` : section « Publication — Trusted Publishing, AUCUN PAT ».
+1. ⏳ Frank : politique Trusted Publishing sur la Marketplace (éditeur electropol-fr : `FrankSAURET/abriand-sin`, `publier.yml`, environnement `marketplace`).
+1. ℹ️ `abriand-sin-0.4.6.vsix` traîne à la racine (non suivi, ignoré par git) : laissé en place.
+
 # 2026.10.0.4
 1. ✅ Seuil de reconfiguration passé à 2026.10.0 : la télémétrie `off` est réappliquée à la mise à jour.
 1. ✅ CHANGELOG daté du 18 octobre 2026 (publication préparée, non publiée). `version` = 2026.10.0.
