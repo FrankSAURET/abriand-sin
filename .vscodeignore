@@ -15,3 +15,5 @@ vsc-extension-quickstart.md
 scripts/**
 CLAUDE.md
 Todo.md
+.vs/**
+erreur.txt

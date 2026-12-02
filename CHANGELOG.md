@@ -1,5 +1,9 @@
 # Change Log
 
+##### [2026.12.0] - prochaine publication
+**Modification**
+* Extension bien plus légère : l'animation de démonstration des snippets passe de 46 Mo à 2,4 Mo.
+
 ## Released
 ##### [2026.10.1] - 18 octobre 2026
 **Nouveauté**

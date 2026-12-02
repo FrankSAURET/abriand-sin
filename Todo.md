@@ -7,6 +7,10 @@
 1. ⏳ Capture réseau réelle (Fiddler/Wireshark) pour confirmer l'audit de télémétrie
 1. ⏳ Remplacer Live Preview (télémétrie Microsoft à clé fixe) par une alternative sans collecte
 
+# 2026.10.1.7
+1. ✅ `.vscodeignore` : `.vs/` et `erreur.txt` exclus du paquet.
+1. ✅ `image/Snippet.gif` refait : 46 Mo → 2,4 Mo (débruitage temporel `hqdn3d`, couleurs arrondies, palette globale 24 couleurs, images dupliquées fusionnées ; 912×484 et durée conservées).
+
 # 2026.10.1.6
 1. ✅ Publication par Trusted Publishing (OIDC), plus aucun PAT : flux `.github/workflows/publier.yml` (étiquette `v<version>`, environnement `marketplace`, Marketplace seulement).
 1. ✅ `scripts/publier.mjs` + script npm `publier` : vérifie, pose et envoie l'étiquette ; `--dry-run` construit le `.vsix`. Garde-fou CHANGELOG adapté au format `##### [version]`.
