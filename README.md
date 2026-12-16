@@ -12,6 +12,7 @@ Collection  d'extension pour travailler en SIN.
 
 ## Description
 * Fournis les outils nécessaires pour développer correctement en **Python**. 
+* Fournis le pack **C/C++ Extension Pack** pour développer en C et C++.
 * Fournis **kablix** un simulateur pico pi / arduino.
 * Fournis les outils pour programmer en **html** et **css**.
 * Fournis une extension (Algorithme Français) pour créer des algorithmes en français.
@@ -36,6 +37,8 @@ Collection  d'extension pour travailler en SIN.
 * [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance) - Un serveur de langage performant et riche en fonctionnalités pour Python dans VS Code
 * [Python Indent](https://marketplace.visualstudio.com/items?itemName=KevinRose.vsc-python-indent) - Corriger l'indentation Python.
 * [Python Docstring Generator](https://marketplace.visualstudio.com/items?itemName=njpwerner.autodocstring) - Génération rapide de docstring avec """
+### C/C++
+* [C/C++ Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack) - Outils de développement en C et C++.
 ### Microcontrôleurs
 * [Kablix](https://marketplace.visualstudio.com/items?itemName=electropol-fr.kablix) - Simulateur de microcontrôleurs (Arduino Uno / Raspberry Pi Pico) 100 % hors ligne.
 * [Arduino VsCode IDE](https://marketplace.visualstudio.com/items?itemName=electropol-fr.arduino-vscode-ide) - Compilation et téléversement Arduino depuis VS Code (basé sur arduino-cli).

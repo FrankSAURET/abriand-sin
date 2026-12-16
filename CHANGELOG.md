@@ -1,6 +1,9 @@
 # Change Log
 
 ##### [2026.12.0] - prochaine publication
+**Nouveauté**
+* Ajout de C/C++ Extension Pack.
+
 **Modification**
 * Extension bien plus légère : l'animation de démonstration des snippets passe de 46 Mo à 2,4 Mo.
 

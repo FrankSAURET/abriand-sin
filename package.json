@@ -75,6 +75,7 @@
 		"KevinRose.vsc-python-indent",
 		"ms-python.python",
 		"ms-python.vscode-pylance",
+		"ms-vscode.cpptools-extension-pack",
 		"njpwerner.autodocstring",
 		"ms-vscode.live-server",
 		"epivision.vscode-file-header",
