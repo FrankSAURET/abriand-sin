@@ -7,6 +7,9 @@
 1. ⏳ Capture réseau réelle (Fiddler/Wireshark) pour confirmer l'audit de télémétrie
 1. ⏳ Remplacer Live Preview (télémétrie Microsoft à clé fixe) par une alternative sans collecte
 
+# 2026.12.0.9
+1. ✅ `package-lock.json` régénéré avec npm 10 : celui de npm 11 faisait échouer `npm ci` sur GitHub (Node 22). Étiquette `v2026.12.0` reposée, rien n'avait été publié.
+
 # 2026.12.0.8
 1. ✅ Publication 2026.12.0 préparée : version, CHANGELOG daté du 16 décembre 2026.
 1. ✅ Ajout de `ms-vscode.cpptools-extension-pack` au pack.
