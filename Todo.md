@@ -1,11 +1,19 @@
 # A faire
-1. ⬜ (rien en attente)
+1. ⬜ Frank : première publication sur Open VSX à la main (open-vsx.org, dépôt du `.vsix`), puis politique Trusted Publishing Open VSX (`FrankSAURET/abriand-sin`, `publier.yml`, `marketplace`).
 
 ## Pour plus tard
 1. ⏳ Créer des profils html/arduino/python/microbit
 1. ⏳ Rendre les chemins linux compatibles
 1. ⏳ Capture réseau réelle (Fiddler/Wireshark) pour confirmer l'audit de télémétrie
 1. ⏳ Remplacer Live Preview (télémétrie Microsoft à clé fixe) par une alternative sans collecte
+
+# 2026.12.0.8
+1. ✅ Publication 2026.12.0 préparée : version, CHANGELOG daté du 16 décembre 2026.
+1. ✅ Ajout de `ms-vscode.cpptools-extension-pack` au pack.
+1. ✅ Flux `publier.yml` : étape Open VSX (Trusted Publishing) après le Marketplace, `ovsx` 1.3.0 exacte.
+1. ✅ `.vscodeignore` : `Erreur.txt` réellement exclu (la casse était fausse).
+1. ℹ️ Open VSX refuse le Trusted Publishing tant que l'extension n'y existe pas : première version à déposer à la main.
+1. ℹ️ Absents d'Open VSX : Pylance, C/C++ Extension Pack, Power Header, Algorithme Français (signalé dans le README).
 
 # 2026.10.1.7
 1. ✅ `.vscodeignore` : `.vs/` et `erreur.txt` exclus du paquet.

@@ -1,13 +1,14 @@
 # Change Log
 
-##### [2026.12.0] - prochaine publication
+## Released
+##### [2026.12.0] - 16 décembre 2026
 **Nouveauté**
 * Ajout de C/C++ Extension Pack.
+* L'extension est aussi proposée sur Open VSX (VSCodium et dérivés).
 
 **Modification**
 * Extension bien plus légère : l'animation de démonstration des snippets passe de 46 Mo à 2,4 Mo.
 
-## Released
 ##### [2026.10.1] - 18 octobre 2026
 **Nouveauté**
 * Le README explique désormais la confidentialité : réglage de télémétrie imposé par la commande « configurer » et connexions réseau des extensions du pack.

@@ -1,20 +1,20 @@
-# Publication d'ABriand SIN sur le Visual Studio Marketplace par Trusted Publishing (OIDC).
-# Aucun VSCE_PAT : le Marketplace fait confiance à CE fichier, dans CE dépôt,
+# Publication d'ABriand SIN sur le Visual Studio Marketplace ET Open VSX par Trusted Publishing (OIDC).
+# Aucun VSCE_PAT ni OVSX_PAT : les deux registres font confiance à CE fichier, dans CE dépôt,
 # dans l'environnement « marketplace ».
-# Le nom du fichier (publier.yml) doit correspondre à la politique enregistrée.
-# Pas d'Open VSX pour cette extension.
+# Le nom du fichier (publier.yml) doit correspondre aux deux politiques enregistrées.
+# Open VSX : la toute première version se dépose à la main, la politique exige une extension existante.
 #
 # Déclenchement : pousser une étiquette vX.Y.Z identique à la version de package.json
 #   git tag v2026.12.0 ; git push origin v2026.12.0
 # ou relancer à la main depuis l'onglet Actions EN CHOISISSANT L'ÉTIQUETTE dans « Use workflow from »
 # (l'environnement n'accepte que les étiquettes v* : un lancement depuis master est refusé).
 #
-# Relançable sans risque : --skip-duplicate.
+# Relançable sans risque : --skip-duplicate des deux côtés.
 #
 # Actions figées par empreinte (SHA) : ce travail a le droit de demander un jeton de publication,
 # une étiquette d'action déplacée en amont ne doit pas pouvoir s'y glisser.
 
-name: Publier (Marketplace)
+name: Publier (Marketplace + Open VSX)
 
 on:
   push:
@@ -43,7 +43,7 @@ jobs:
         with:
           node-version: 22
 
-      - run: npm ci                 # vsce vient du lock
+      - run: npm ci                 # vsce et ovsx viennent du lock
 
       - name: Vérifier que l'étiquette correspond à package.json
         run: |
@@ -89,3 +89,7 @@ jobs:
 
       - name: Publier sur le Visual Studio Marketplace (OIDC, sans PAT)
         run: npx vsce publish --packagePath "$VSIX" --oidc --skip-duplicate
+
+      # Pas de OVSX_PAT ici : s'il était présent, il passerait avant le trusted publishing.
+      - name: Publier sur Open VSX (trusted publishing, sans PAT)
+        run: npx ovsx publish "$VSIX" --trusted-publishing --skip-duplicate

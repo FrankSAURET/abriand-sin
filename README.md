@@ -28,6 +28,8 @@ Collection  d'extension pour travailler en SIN.
 * Pour lancer le tuto, faire : « Aide > Prise en main > Ouvrir une procédure pas à pas... » et choisir « Bien commencer en SIN avec Visual Studio ».
 
 ## Extensions dans ce pack
+Pylance, C/C++ Extension Pack, Power Header et Algorithme Français n'existent pas sur Open VSX : ils ne sont pas installés avec la version du pack qui en provient.
+
 ### Mise en forme
 * [Better Comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments) - Améliorez vos commentaires de code en annotant avec des alertes, des informations, des tâches à faire et plus encore !
 * [Power Header](https://marketplace.visualstudio.com/items?itemName=epivision.vscode-file-header) - Ajout d'en-tête automatique.
